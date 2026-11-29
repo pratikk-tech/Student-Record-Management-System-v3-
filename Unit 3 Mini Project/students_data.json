@@ -1,0 +1,58 @@
+{
+    "1014": {
+        "identity": [
+            "1014",
+            "1207",
+            "2007 07 12"
+        ],
+        "name": "Pratik Kasar",
+        "department": "AIML",
+        "contact": {
+            "address": "KPG",
+            "email": "e1@nomail.com"
+        },
+        "subjects": [
+            "Python",
+            "IDS",
+            "Maths"
+        ],
+        "marks": [
+            95,
+            89,
+            88
+        ],
+        "attendance": [
+            100,
+            98,
+            99
+        ]
+    },
+    "2126UMLM1014": {
+        "identity": [
+            "2126UMLM1014",
+            "1014",
+            "2008-05-16"
+        ],
+        "name": "Pratik Kasar",
+        "department": "AIML",
+        "contact": {
+            "address": "Shrirampur",
+            "email": "pratik@gmail.com"
+        },
+        "subjects": [
+            "Python",
+            "C",
+            "Maths"
+        ],
+        "marks": [
+            10,
+            8,
+            9
+        ],
+        "attendance": [
+            95,
+            94,
+            93
+        ]
+    }
+}
